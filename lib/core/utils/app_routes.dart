@@ -1,3 +1,3 @@
 class AppRoutes {
-  static const String mainLayoutRoute = "mainLayout";
+  static const String homeScreen = "HomeScreen";
 }
