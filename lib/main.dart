@@ -1,5 +1,5 @@
 import 'package:contact_app/core/utils/app_routes.dart';
-import 'package:contact_app/features/screens/main_layout.dart';
+import 'package:contact_app/features/screens/home_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -14,8 +14,8 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'contact app',
-      routes: {AppRoutes.mainLayoutRoute: (_) => MainLayout()},
-      initialRoute: AppRoutes.mainLayoutRoute,
+      initialRoute: AppRoutes.homeScreen,
+      routes: {AppRoutes.homeScreen: ((_) => HomeScreen())},
     );
   }
 }
