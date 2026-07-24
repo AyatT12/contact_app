@@ -18,6 +18,7 @@ class CustomTextField extends StatelessWidget {
     return TextFormField(
       controller: controller,
       keyboardType: keyboardType,
+      style: TextStyle(color: AppColors.lightBlue),
       decoration: InputDecoration(
         hintText: hintText,
         hintStyle: TextStyle(color: AppColors.secondaryColor),

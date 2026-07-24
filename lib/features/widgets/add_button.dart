@@ -18,7 +18,7 @@ class AddButton extends StatelessWidget {
       style: ElevatedButton.styleFrom(
         backgroundColor: AppColors.secondaryColor,
         foregroundColor: AppColors.primaryColor,
-        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 20),
+        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       ),
       onPressed: onPressed,
